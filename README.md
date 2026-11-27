@@ -22,10 +22,6 @@ I'm a passionate developer and competitive programmer with expertise in multiple
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VIRUSGAMING64&langs_count=20&custom_title=VIRUSGAMING64%20LANGS&layout=compact&theme=github_dark)
 
-### 🏆 Codeforces Stats
-
-![Codeforces Stats](https://raw.githubusercontent.com/VIRUSGAMING64/cf-stats/main/output/light_card.svg#gh-dark-mode-only)
-
 ---
 
 
@@ -395,40 +391,6 @@ I'm a passionate developer and competitive programmer with expertise in multiple
 
 
 
-
-## 🚀 My Projects
-
-### Featured Repositories
-
-#### 🔧 [Jamazon](https://github.com/VIRUSGAMING64/Jamazon) ⭐ 11
-**Python** | first programing project UH 
-
-#### 🐚 [vshell](https://github.com/VIRUSGAMING64/vshell) ⭐ 9
-**Python** | No description available
-
-#### 🔧 [asm-pypas](https://github.com/VIRUSGAMING64/asm-pypas) ⭐ 8
-**CSS** | A simple interpreter
-
-#### 🐚 [mgtb_vshell](https://github.com/VIRUSGAMING64/mgtb_vshell) ⭐ 5
-**Go** | No description available
-
-#### 🔧 [ogetproxy](https://github.com/VIRUSGAMING64/ogetproxy) ⭐ 5
-**Go** | over gets proxy for sergio22 project (to mount in render )
-
-#### 🌐 [webcacher2](https://github.com/VIRUSGAMING64/webcacher2) ⭐ 5
-**Go** | No description available
-
-#### 🔧 [pydwarfs](https://github.com/VIRUSGAMING64/pydwarfs) ⭐ 4
-**Python** | No description available
-
-#### 🐚 [MPTB_vshell](https://github.com/VIRUSGAMING64/MPTB_vshell) ⭐ 4
-**CSS** | Is an new modular python-telegram-bot version of vshell
-
-#### 🔧 [S-MIPS-2026-2027](https://github.com/VIRUSGAMING64/S-MIPS-2026-2027) ⭐ 2
-**Assembly** | No description available
-
-#### 🔧 [VIRUSGAMING64](https://github.com/VIRUSGAMING64/VIRUSGAMING64) ⭐ 1
-**Python** | No description available
 
 ---
 
@@ -442,17 +404,6 @@ I'm a passionate developer and competitive programmer with expertise in multiple
 | 🏅 Codeforces | [VIRUSGAMING](https://codeforces.com/profile/VIRUSGAMING) |
 | 📧 Email | [virusroger6@gmail.com](mailto:virusroger6@gmail.com) |
 
-</div>
-
----
-
-## 📈 GitHub Activity
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VIRUSGAMING64&show_icons=true&theme=github_dark&count_private=true)
-
-[![roadmap.sh](https://roadmap.sh/card/wide/683acc5fd3156c8eaf28c392?variant=dark)](https://roadmap.sh)
 </div>
 
 ---
