@@ -42,11 +42,9 @@ I'm a passionate developer and competitive programmer with expertise in multiple
 ---
 
 
-## 🎯 What I'm Working On
-
-- 🔨 Developing modular Telegram bots
-- 🌱 Improving my competitive programming skills
-- 💻 Building web applications and automation tools
-- 📚 Learning new technologies and frameworks
+## 🛠️ What I Build & Explore
+- 🤖 **Bots & automation** — modular Telegram bots and tools that automate repetitive tasks.
+- 🏁 **Competitive programming** — solving problems on [Codeforces](https://codeforces.com/profile/VIRUSGAMING).
+- ⚙️ **Low-level programming** — Go, Python and C/C++, with a focus on systems and performance.
 
 ---
