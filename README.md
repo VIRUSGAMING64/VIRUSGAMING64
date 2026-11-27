@@ -12,7 +12,25 @@ I'm a passionate developer and competitive programmer with expertise in multiple
 
 ### 🛠️ Technical Skills
 
-[![skills](https://skillicons.dev/icons?i=cpp,c,cs,py,js,go,java,flask,fastapi,bots,gmail,git,github,vscode,windows,linux,arch,ubuntu&perline=6)](https://skillicons.dev)
+#### 💻 Languages
+
+[![Languages](https://skillicons.dev/icons?i=cpp,c,cs,py,js,go,java&perline=7)](https://skillicons.dev)
+
+#### 🌐 Frameworks & Bots
+
+[![Frameworks and bots](https://skillicons.dev/icons?i=flask,fastapi,bots&perline=3)](https://skillicons.dev)
+
+#### 🧰 Tools & DevOps
+
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,vim,bash,docker,npm&perline=7)](https://skillicons.dev)
+
+#### 🖥️ Operating Systems
+
+[![Operating systems](https://skillicons.dev/icons?i=windows,debian,linux,arch,ubuntu&perline=5)](https://skillicons.dev)
+
+#### 📬 Other
+
+[![Other](https://skillicons.dev/icons?i=gmail,stackoverflow&perline=2)](https://skillicons.dev)
 
 ### 📊 Language Statistics
 
